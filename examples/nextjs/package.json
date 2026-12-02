@@ -10,9 +10,9 @@
     "generate": "developerEhsan-api-client generate --input ./lib/api/openapi.json --output ./lib/api/types/generated"
   },
   "dependencies": {
-    "@developerehsan/api-client": "^1.0.0",
-    "@developerehsan/api-client-cli": "^1.0.0",
-    "@developerehsan/api-client-query": "^0.2.2",
+    "@developerehsan/api-client": "^2.0.0",
+    "@developerehsan/api-client-cli": "^1.0.2",
+    "@developerehsan/api-client-query": "^0.2.4",
     "@tanstack/react-query": "^5.101.4",
     "axios": "^1.18.1",
     "next": "16.2.12",
