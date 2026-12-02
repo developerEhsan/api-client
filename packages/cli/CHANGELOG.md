@@ -1,5 +1,12 @@
 # @developerehsan/api-client-cli
 
+## 1.0.2
+
+### Patch Changes
+
+- Updated dependencies [[`4e8f9d8`](https://github.com/developerEhsan/api-client/commit/4e8f9d87671e067c2970314bbc7174c4b19f9211)]:
+  - @developerehsan/api-client@2.0.0
+
 ## 1.0.1
 
 ### Patch Changes
